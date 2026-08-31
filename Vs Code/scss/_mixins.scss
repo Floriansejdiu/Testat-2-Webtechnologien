@@ -1,0 +1,8 @@
+@use "variables" as *;
+
+/* === MIXINS === */
+@mixin respond-min($width) {
+  @media (min-width: $width) {
+    @content;
+  }
+}

@@ -1,0 +1,27 @@
+/* === VARIABLES === */
+/* Farben / Basics */
+/* Breakpoints */
+/* Spacing & Sizes */
+/* === MIXINS === */
+/* === RESPONSIVE === */
+/* Tablet */
+@media (min-width: 600px) {
+  nav ul {
+    gap: 2rem;
+  }
+  .cv-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .profile-image {
+    width: 180px;
+    height: 180px;
+  }
+}
+/* Desktop */
+@media (min-width: 900px) {
+  .cv-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/*# sourceMappingURL=responsive.css.map */

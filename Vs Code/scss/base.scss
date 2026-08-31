@@ -1,0 +1,35 @@
+@use "variables" as *;
+
+:root {
+  --primary: #{$primary};
+  --bg: #{$bg};
+  --max-width: #{$max-width};
+}
+
+* { box-sizing: border-box; }
+
+body {
+  font-family: 'Roboto', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  background: $bg;
+  color: #111827;
+  line-height: 1.45;
+}
+
+.site-title {
+  font-size: 36px;
+  margin: 0;
+}
+
+h2 { font-size: 2em; }
+
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: auto;
+}
+
+.skip-link:focus {
+  left: 0;
+  top: 0;
+  background: yellow;
+}

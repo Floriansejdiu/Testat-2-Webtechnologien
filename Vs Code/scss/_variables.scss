@@ -1,0 +1,17 @@
+/* === VARIABLES === */
+
+/* Farben / Basics */
+$primary: #1e3a8a;
+$bg: #f8fafc;
+$max-width: 1100px;
+
+/* Breakpoints */
+$bp-tablet: 600px;
+$bp-desktop: 900px;
+
+/* Spacing & Sizes */
+$gap-base: 1rem;
+$gap-tablet: $gap-base * 2; 
+
+$profile-mobile: 130px;
+$profile-desktop: $profile-mobile + 50px; 

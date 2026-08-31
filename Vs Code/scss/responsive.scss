@@ -1,0 +1,30 @@
+@use "variables" as *;
+@use "mixins" as *;
+
+/* === RESPONSIVE === */
+
+/* Tablet */
+@include respond-min($bp-tablet) {
+
+  nav ul {
+    gap: $gap-tablet; 
+  }
+
+  .cv-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .profile-image {
+    width: $profile-desktop;  
+    height: $profile-desktop;  
+  }
+}
+
+/* Desktop */
+@include respond-min($bp-desktop) {
+
+  .cv-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+

@@ -1,0 +1,65 @@
+@use "variables" as *;
+
+.container {
+  width: 90%;
+  max-width: $max-width;
+  margin: 0 auto;
+}
+
+header {
+  background: linear-gradient(135deg, $primary 0%, #2563eb 100%);
+  padding: 1.2rem;
+  color: white;
+  margin-bottom: 2rem;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: $gap-base;
+  padding: 0;
+  margin-top: 1rem;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+footer {
+  margin-top: 3rem;
+  text-align: center;
+  padding: 1rem;
+  background: #e5e7eb;
+  color: #374151;
+  font-size: 0.9em;
+}
+
+
+.news-list { overflow: hidden; }
+
+.news-item {
+  float: left;
+  width: 48%;
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.news-item:nth-of-type(odd) { margin-right: 4%; }
+
+/* Lebenslauf als Grid */
+.cv-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.cv-date {
+  font-weight: bold;
+  color: #6b7280;
+  margin-bottom: 0.5rem;
+}
